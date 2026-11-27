@@ -1,5 +1,6 @@
 *.venv
 *.pdf
+*/assignments/.vscode/
 /ee503_probability_for_electrical_and_computer_engineers/
 /eep502_analytical_methods_for_electrical_engineering/additional_material/
 /eep502_analytical_methods_for_electrical_engineering/reading_materials/
