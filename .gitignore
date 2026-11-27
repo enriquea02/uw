@@ -32,3 +32,4 @@
 .vscode/settings.json
 .vscode/c_cpp_properties.json
 /eep502_analytical_methods_for_electrical_engineering/reading_material/
+*.DS_Store
